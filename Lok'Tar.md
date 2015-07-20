@@ -1,0 +1,3 @@
+# Lok'Tar
+
+Lok’Tar had a rough life. The child of an orc and a human, he was shunned by both societies. Having no friends among his own kind, he learned to fend for himself and not just hold his own in a fight, but excel at it. It turns out pent up aggression can be a useful tool in the right fists. As he got older his dislike of orcs and humans grew, and he eventually saw them all as “filthy,” much preferring the company of half-breeds like himself. He has few friends, and does whatever he can to make sure he doesn’t make anymore, but those that earn his respect can expect to gain a trustworthy and powerful ally.

@@ -1,0 +1,3 @@
+# The Eye of Apsu
+
+The Eye of Apsu is the most precious treasure of the metallic dragons. It’s said that Apsu, God of the metallic dragons, physically removed one of his eyes and gifted it to them, allowing him to watch over them for all eternity and aid them in their times of need. The legitimacy of this story is uncertain, but the powers of the eye supports the blessing given. Whoever holds the eye becomes a beacon, protecting all nearby from the auras and breath attacks of chromatic dragons, as well as mightily increasing the power of their own auras and breath attacks. When races other than dragons hold the eye, the results are unknown.

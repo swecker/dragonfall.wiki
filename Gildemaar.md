@@ -1,0 +1,3 @@
+# Gildemaar - The Golden King
+
+Gildemaar is the head of the Metallic dragons who resides on the floating island over the humanoid capital city. He has the final say in all major decisions for his kind, and works closely with the leaders of the capital city in order to assure that peace is maintained. Ancient and wise (not to mention being physically the largest and most intimidating), he is seen as the prime example of dragon-kind. His courage is an inspiration, and has carried his followers through many seemingly impossible battles against their enemies, the chromatic dragons. Under his leadership, the reign of the metallic dragons could last for untold centuries to come.

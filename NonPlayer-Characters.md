@@ -7,3 +7,4 @@
 - [[ Shahasiss ]]
 - [[ Black Talon ]]
 - [[ Lifestrand Wyrm ]]
+- [[ Eye of Apsu ]]

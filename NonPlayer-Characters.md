@@ -6,3 +6,4 @@
 - [[ Sanguiss ]]
 - [[ Shahasiss ]]
 - [[ Black Talon ]]
+- [[ Lifestrand Wyrm ]]

@@ -1,0 +1,3 @@
+# The Dragon Council
+
+Accompanying Gildemaar on the council are dragons representing each of their kind, as well as Meera of the Pathfinders Guild, and to a lesser degree, representatives of each other humanoid race. The names of the dragons are as follows: Gildemaar the gold (male); Tilessria the silver (female); Rethrick the bronze (male); Kesh the brass (male); and Piili the copper (female). All humanoid representatives live in the capital city, while the dragons each live in their own native lands.

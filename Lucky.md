@@ -3,7 +3,7 @@
 At first glance, Lucky appears happy and outgoing. He’s good at making quick friends, but deeper relationships don’t come as easily. He’s charismatic and skilled at defusing conflicts when the need arises, but can become abnormally aggressive when pushed too far, resulting in severe harm to the target of his aggression, or more likely (not being particularly strong or fast) himself. Thankfully it takes a lot to push him too far, so it doesn’t happen very often. Lucky has a deep-seated hatred for all things undead. Call it a weakness. Anything undead, or even generally related to undead strikes a nerve with him. For being neutral good, his morals boundaries are uncharacteristically vague. He tries his best to do what’s right, but often he doesn’t really know what “right” is. Mostly he just goes by feeling.
 
 
-## His Story
+## History
 
 Lucky is a neutral good human cleric with dark green eyes and clean cut, pitch black hair. Popular opinion dictates that he is very handsome.
 

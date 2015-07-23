@@ -1,13 +1,13 @@
 # Lucky
 
-At first glance, Lucky appears happy and outgoing. He’s good at making quick friends, but deeper relationships don’t come as easily. He’s charismatic and skilled at defusing conflicts when the need arises, but can become abnormally aggressive when pushed too far, resulting in severe harm to the target of his aggression, or more likely (not being particularly strong or fast) himself. Thankfully it takes a lot to push him too far, so it doesn’t happen very often. Lucky has a deep-seated hatred for all things undead. Call it a weakness. Anything undead, or even generally related to undead strikes a nerve with him. For being neutral good, his morals boundaries are uncharacteristically vague. He tries his best to do what’s right, but often he doesn’t really know what “right” is. Mostly he just goes by feeling.
+At first glance Lucky appears happy and outgoing. He’s good at making quick friends, but deeper relationships don’t come as easily. He’s charismatic and skilled at defusing conflicts when the need arises, but can become abnormally aggressive when pushed too far, resulting in severe harm to the target of his aggression, or more likely (not being particularly strong or fast) himself. Thankfully it takes a lot to push him too far, so it doesn’t happen very often. Lucky has a deep-seated hatred for all things undead. Call it a weakness. Anything undead, or even generally related to undead strikes a nerve with him. For being neutral good, his morals boundaries are uncharacteristically vague. He tries his best to do what’s right, but often he doesn’t really know what “right” is. Mostly he just goes by feeling.
 
 
 ## History
 
 Lucky is a neutral good human cleric with dark green eyes and clean cut, pitch black hair. Popular opinion dictates that he is very handsome.
 
-Lucky grew up in a tiny town far isolated from the majority of the conflicts in the humanoid kingdoms. His family was wealthy, having had a successful mining operation overseen by them for two generations now, Lucky being the next heir in line. From a very young age he was exceptionally outgoing, and often looked out the large window in the front room of his family’s mansion, fascinated by the interactions of the people in the town below.
+Lucky grew up in a tiny town far isolated from the majority of the conflicts in the humanoid kingdoms. His family was wealthy, having had a successful mining operation overseen by them for two generations, Lucky being the next heir in line. From a very young age he was exceptionally outgoing, and often looked out the large window in the front room of his family’s mansion, fascinated by the interactions of the people in the town below.
 
 It was one day while looking out the window the he saw a caravan approaching. Its members were all youthful in appearance, and dressed in spotless red robes, seemingly untouched by the mud on which they walked. They said they were members of a religion known as The Last Song, and claimed that through their beliefs and rituals, had gained eternal life; a gift which they wished to share with all those who proved worthy to receive it.
 

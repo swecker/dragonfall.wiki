@@ -1,1 +1,1 @@
-- [[ Eye of Apsu ]]
+- [[ The Eye of Apsu | Eye of Apsu ]]

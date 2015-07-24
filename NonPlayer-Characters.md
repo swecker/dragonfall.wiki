@@ -6,6 +6,6 @@
 - [[ Mence ]]
 - [[ Sanguiss ]]
 - [[ Shahasiss ]]
-- [[ Black Talon ]]
+- [[ The Black Talon | Black Talon ]]
 - [[ Lifestrand Wyrm ]]
 - [[ Eye of Apsu ]]

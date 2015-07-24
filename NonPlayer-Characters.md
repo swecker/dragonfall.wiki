@@ -8,4 +8,3 @@
 - [[ Shahasiss ]]
 - [[ The Black Talon | Black Talon ]]
 - [[ Lifestrand Wyrm ]]
-- [[ Eye of Apsu ]]

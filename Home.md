@@ -4,4 +4,4 @@ Welcome to the dragonfall wiki!
 - [[ Story Arc ]]
 - [[ Player Characters ]]
 - [[ NonPlayer Characters ]]
-- [[ misc ]]
+- [[ Misc ]]

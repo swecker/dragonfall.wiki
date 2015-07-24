@@ -1,1 +1,2 @@
 - [[ The Eye of Apsu | Eye of Apsu ]]
+- [[ The Watchers Guild | Watchers Guild ]]

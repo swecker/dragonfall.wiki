@@ -1,7 +1,7 @@
 # Notable NPCs
 
 - [[ Gildemaar ]]
-- [[ Dragon Council ]]
+- [[ The Dragon Council | Dragon Council ]]
 - [[ Meera ]]
 - [[ Mence ]]
 - [[ Sanguiss ]]

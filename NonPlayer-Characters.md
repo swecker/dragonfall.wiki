@@ -2,7 +2,8 @@
 
 - [[ Gildemaar ]]
 - [[ Dragon Council ]]
-- [[ Meera & Mence ]]
+- [[ Meera ]]
+- [[ Mence ]]
 - [[ Sanguiss ]]
 - [[ Shahasiss ]]
 - [[ Black Talon ]]
